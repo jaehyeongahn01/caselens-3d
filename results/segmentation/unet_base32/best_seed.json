@@ -1,0 +1,7 @@
+{
+ "best_seed": 42,
+ "checkpoint": "unet_base32/seed42/best.pt",
+ "threshold": 0.4,
+ "selected_by": "val Dice",
+ "val_dice": 0.8723546516787991
+}

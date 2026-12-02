@@ -1,0 +1,6 @@
+{
+  "model": "intfloat/multilingual-e5-small",
+  "dim": 384,
+  "n_chunks": 230,
+  "backend": "faiss.IndexFlatIP"
+}

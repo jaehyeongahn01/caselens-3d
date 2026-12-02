@@ -1,0 +1,14 @@
+{
+ "classification_run": "0.baseline_noweights",
+ "seed": 43,
+ "checkpoint": "outputs/classification/0.baseline_noweights/seed43/best.pt",
+ "layer": "layer4",
+ "target": "predicted class (true-class maps also computed)",
+ "normalize": "relu then divide by max",
+ "input": 224,
+ "head_region_threshold": 15,
+ "near_px": 16,
+ "n_test": 431,
+ "n_with_mask": 254,
+ "n_all_zero": 0
+}

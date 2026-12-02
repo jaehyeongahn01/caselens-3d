@@ -1,0 +1,103 @@
+{
+  "patient_id": "ReMIND-066",
+  "level": 1,
+  "label": "구조화된 메타데이터 기반 사례 사실표 (임상 기록 아님)",
+  "source": {
+    "file": "ReMIND-Dataset-Clinical-Data-September-2023.xlsx",
+    "sheet": "첫 번째 시트",
+    "case_number": "066",
+    "collection_url": "https://www.cancerimagingarchive.net/collection/remind/",
+    "doi": "10.7937/3RAG-D070",
+    "licence": "CC BY 4.0 (TCIA 데이터셋 라이선스)"
+  },
+  "follow_up_meaning": "표의 'Follow-Up'은 절제 범위(잔존 종양 부피 구간)만 뜻하며 임상 경과가 아님",
+  "facts": {
+    "diagnosis": {
+      "label": "진단(병리 조직 유형)",
+      "raw": "Glioblastoma",
+      "display": "Glioblastoma"
+    },
+    "who_grade": {
+      "label": "WHO 등급",
+      "raw": "4",
+      "display": "WHO grade 4"
+    },
+    "idh_mutant": {
+      "label": "IDH 변이",
+      "raw": "No",
+      "display": "아니오"
+    },
+    "codeletion_1p19q": {
+      "label": "1p/19q 공동 결실",
+      "raw": "No",
+      "display": "아니오"
+    },
+    "mgmt_methylation": {
+      "label": "MGMT 프로모터 메틸화",
+      "raw": "Yes",
+      "display": "예"
+    },
+    "tumor_location": {
+      "label": "종양 위치",
+      "raw": "Left Frontal",
+      "display": "Left Frontal"
+    },
+    "laterality": {
+      "label": "편측(Laterality)",
+      "raw": "Left",
+      "display": "왼쪽"
+    },
+    "eloquence": {
+      "label": "기능 중요 영역(Eloquence)",
+      "raw": "Yes",
+      "display": "예"
+    },
+    "enhancement": {
+      "label": "조영 증강",
+      "raw": "Yes",
+      "display": "예"
+    },
+    "preop_volume_ml": {
+      "label": "수술 전 종양 부피",
+      "raw": 56.4002990389618,
+      "display": "56.4 mL"
+    },
+    "reoperation": {
+      "label": "재수술(이전 개두술 있음)",
+      "raw": "No",
+      "display": "아니오"
+    },
+    "awake_craniotomy": {
+      "label": "각성 개두술",
+      "raw": "No",
+      "display": "아니오"
+    },
+    "resection_after_imri": {
+      "label": "수술 중 MRI 후 추가 절제",
+      "raw": "Yes",
+      "display": "예"
+    },
+    "intraop_residual_bin": {
+      "label": "수술 중 잔존 종양 부피 구간",
+      "raw": "Intraoperative GTR=No, Intraoperative < 1 mL=Yes, Intraoperative 1 to 5 mL=No, Intraoperative 5 to 25 mL=No",
+      "display": "1 mL 미만"
+    },
+    "postop_residual_bin": {
+      "label": "수술 후 잔존 종양 부피 구간",
+      "raw": "Postoperative GTR=Yes, Postoperative < 1mL=No, Postoperative 1 to 5 mL=No, Postoperative 5 to 25 mL=No",
+      "display": "전절제(GTR), 잔존 종양 없음"
+    },
+    "scanner": {
+      "label": "수술 전 MRI 장비",
+      "raw": "Siemens 3T Prisma; Tesla=3",
+      "display": "Siemens 3T Prisma, 자기장 세기 3 T"
+    }
+  },
+  "not_available": [
+    "서술형 보고서(영상 판독문, 수술 기록, 병리 보고서 전문)",
+    "생존 기간 또는 생존 여부",
+    "재발 여부와 재발 시점",
+    "보조 치료(항암, 방사선) 내역",
+    "수술 후 임상 경과와 합병증"
+  ]
+}

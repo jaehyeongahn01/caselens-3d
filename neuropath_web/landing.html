@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>CaseLens 3D - 뇌 MRI 증례 학습 플랫폼</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg: #f3f4f8; --card: #ffffff; --line: #e6e8ef; --line2: #eef0f5;
+    --ink: #1b1f2e; --ink2: #4b5266; --ink3: #7b8298;
+    --accent: #4f46e5; --accent-soft: #eef0ff; --blue: #2563eb; --blue-soft: #e8f0ff;
+    --dark: #0b1020; --dark2: #151b33; --dark-line: #2a3256;
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; background: var(--bg); color: var(--ink);
+    font: 13px/1.5 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Segoe UI", sans-serif; }
+  svg { display: block; }
+  header.top { display: flex; align-items: center; height: 58px; padding: 0 20px; background: var(--card); border-bottom: 1px solid var(--line); }
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .brand .logo { width: 30px; height: 30px; color: var(--accent); flex: none; }
+  .brand b { font-size: 19px; letter-spacing: -.3px; white-space: nowrap; }
+  main { max-width: 1120px; margin: 0 auto; padding: 48px 24px 32px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+  .eyebrow { display: inline-block; font-size: 12px; font-weight: 600; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 3px 12px; margin-bottom: 16px; }
+  h1 { margin: 0 0 14px; font-size: 42px; line-height: 1.15; letter-spacing: -1px; color: var(--dark); }
+  h1 span { color: var(--accent); }
+  .lead { margin: 0 0 28px; font-size: 16px; color: var(--ink2); }
+  a.btn { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; font-size: 15px; font-weight: 600; padding: 12px 28px; border-radius: 12px; box-shadow: 0 6px 18px rgba(79,70,229,.28); }
+  a.btn:hover { background: #4338ca; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .notice { margin: 24px 0 0; font-size: 12.5px; color: var(--ink3); max-width: 440px; }
+  figure { margin: 0; background: var(--dark); border: 1px solid var(--dark-line); border-radius: var(--radius); overflow: hidden; box-shadow: 0 10px 30px rgba(20,24,50,.14); }
+  figure img { display: block; width: 100%; height: auto; }
+  figcaption { padding: 8px 14px; font-size: 11.5px; color: #aab2d0; background: var(--dark2); border-top: 1px solid var(--dark-line); }
+  @media (max-width: 800px) {
+    main { grid-template-columns: 1fr; gap: 28px; padding-top: 28px; }
+    h1 { font-size: 32px; }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M16 3l11 6v14l-11 6-11-6V9z" fill="#eef0ff"/><path d="M5 9l11 6 11-6M16 15v14"/></svg>
+    <b>CaseLens 3D</b>
+  </div>
+</header>
+<main>
+  <section>
+    <span class="eyebrow">뇌 MRI 증례 학습 플랫폼</span>
+    <h1>Explore the Case.<br><span>Understand the Brain.</span></h1>
+    <p class="lead">실제 뇌 MRI 증례를 3D로 탐색하고 AI와 함께 학습하세요.</p>
+    <a class="btn" href="index.html">증례 학습 시작</a>
+    <p class="notice">교육·연구용 학습 도구예요. 진단이나 치료 결정에 사용할 수 없어요.</p>
+  </section>
+  <figure>
+    <img src="landing-preview.webp" width="1200" height="900" fetchpriority="high" alt="ReMIND-013 증례의 3D 뇌와 종양 렌더">
+    <figcaption>ReMIND 데이터셋(TCIA, CC BY 4.0)의 증례 ReMIND-013 수술 전 영상으로 만든 3D 렌더 · 붉은 영역: 종양 분할</figcaption>
+  </figure>
+</main>
+</body>
+</html>

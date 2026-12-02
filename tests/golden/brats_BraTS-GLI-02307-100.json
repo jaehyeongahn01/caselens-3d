@@ -1,0 +1,95 @@
+{
+ "dims": [
+  140,
+  179,
+  155
+ ],
+ "lab_sha1": "271ec703f17370752c96956056a2f786f0ebdb8b",
+ "meshes": {
+  "L1": {
+   "nf": 320,
+   "nv": 162
+  },
+  "L2": {
+   "nf": 29999,
+   "nv": 14998
+  },
+  "L3": {
+   "nf": 15088,
+   "nv": 7580
+  },
+  "L4": null,
+  "brain": {
+   "nf": 40000,
+   "nv": 20002
+  }
+ },
+ "name": "BraTS-GLI-02307-100",
+ "origin": [
+  -69.0,
+  -105.0,
+  -67.0
+ ],
+ "spacing": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "stats": {
+  "1": {
+   "bbox_extent_mm": [
+    15.0,
+    32.0,
+    22.0
+   ],
+   "centroid_mm": [
+    39.5,
+    -48.6,
+    7.5
+   ],
+   "elongation": 3.18,
+   "surface_mm2": 159.7,
+   "volume_ml": 0.11
+  },
+  "2": {
+   "bbox_extent_mm": [
+    58.0,
+    61.0,
+    48.0
+   ],
+   "centroid_mm": [
+    35.0,
+    -53.9,
+    14.4
+   ],
+   "elongation": 1.63,
+   "surface_mm2": 12815.6,
+   "volume_ml": 21.79
+  },
+  "3": {
+   "bbox_extent_mm": [
+    45.0,
+    56.0,
+    54.0
+   ],
+   "centroid_mm": [
+    34.0,
+    -53.1,
+    12.0
+   ],
+   "elongation": 1.75,
+   "surface_mm2": 5996.6,
+   "volume_ml": 15.92
+  },
+  "4": {
+   "surface_mm2": 0.0,
+   "volume_ml": 0.0
+  }
+ },
+ "vols_sha1": {
+  "t1c": "65f920cf11d39d939e5067510b001c82f5d6a3b0",
+  "t1n": "d2e89421e655e009028d42baf95625fa9452b470",
+  "t2f": "7cd8d15449ee64c79c0d8f6ab60ed10b3e1ec8b0",
+  "t2w": "cc5b2091178945a343d8692c56622ab92730d1ab"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "config_sha": "5ffeb06a",
+ "hparams": {
+  "AUGMENTATION": "Compose( RandomHorizontalFlip(p=0.5) RandomAffine(degrees=[-10.0, 10.0], translate=(0.05, 0.05), scale=(0.9, 1.1), interpolation=InterpolationMode.NEAREST, fill=0) ColorJitter(brightness=(0.8, 1.2), contrast=(0.8, 1.2)) )",
+  "BASE_CH": 32,
+  "BATCH_SIZE": 16,
+  "BCE_WEIGHT": 1.0,
+  "DICE_WEIGHT": 1.0,
+  "IMG_SIZE": 256,
+  "LR": 0.001,
+  "MAX_EPOCHS": 60,
+  "OPTIMIZER": "AdamW",
+  "PATIENCE": 12,
+  "SCHEDULER": "cosine",
+  "SEEDS": [
+   42,
+   43,
+   44
+  ],
+  "THRESHOLD_GRID": [
+   0.2,
+   0.25,
+   0.3,
+   0.35,
+   0.4,
+   0.45,
+   0.5,
+   0.55,
+   0.6,
+   0.65,
+   0.7,
+   0.75,
+   0.8
+  ],
+  "VAL_THRESHOLD": 0.5,
+  "WEIGHT_DECAY": 0.0001
+ },
+ "code_hashes": {
+  "load_pair": "112b2465",
+  "SegDataset": "n/a",
+  "make_loaders": "7b9d9f18",
+  "DoubleConv": "n/a",
+  "UNet": "n/a",
+  "soft_dice_loss": "b4160098",
+  "seg_loss": "fb99ecd1",
+  "dice_iou": "e8e8fd20",
+  "predict_probs": "544f82cd",
+  "choose_threshold": "13a47664",
+  "run_seed": "b34d08cf"
+ },
+ "split_csv_sha": "148e9bf12252"
+}

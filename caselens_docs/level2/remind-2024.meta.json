@@ -1,0 +1,16 @@
+{
+  "doc_id": "remind-2024",
+  "level": 2,
+  "doc_type": "dataset_paper",
+  "title": "ReMIND: The Brain Resection Multimodal Imaging Database",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11093985/",
+  "doi": "10.1038/s41597-024-03295-z",
+  "licence": "CC BY 4.0",
+  "licence_europepmc": "cc by",
+  "licence_verified": true,
+  "quote_only": false,
+  "case_ids": [],
+  "language": "en",
+  "retrieved_at": "2026-11-26",
+  "file": "remind-2024.md"
+}

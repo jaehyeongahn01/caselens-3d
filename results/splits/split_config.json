@@ -1,0 +1,42 @@
+{
+  "class_order": [
+    "glioma_tumor",
+    "meningioma_tumor",
+    "no_tumor",
+    "pituitary_tumor"
+  ],
+  "class_ko": {
+    "glioma_tumor": "신경교종",
+    "meningioma_tumor": "수막종",
+    "no_tumor": "종양 없음",
+    "pituitary_tumor": "뇌하수체 종양"
+  },
+  "seed": 42,
+  "ratio": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "near_dup": {
+    "hash": "dHash 64bit (9x8 gray LANCZOS)",
+    "max_hamming": 3,
+    "same_class_only": true
+  },
+  "unit": "pixel group (sha256 of '{w}x{h}:'+RGB bytes), one representative file per group",
+  "counts": {
+    "pixel_groups": 2870,
+    "clusters": 2483,
+    "classification": {
+      "train": 2008,
+      "val": 431,
+      "test": 431
+    },
+    "segmentation": {
+      "train": 1181,
+      "val": 254,
+      "test": 254
+    }
+  },
+  "input_inventory_sha256": "f1bd55e84a18a803e9a1d66549172ae0163f1301574bb01170e293becc749212",
+  "paths_relative_to": "DATA (the folder that contains sartaj/ and brisc_review/)"
+}

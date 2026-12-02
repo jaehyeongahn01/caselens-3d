@@ -1,0 +1,24 @@
+[Unit]
+Description=CaseLens 3D backend
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=caselens
+Group=caselens
+WorkingDirectory=/opt/caselens
+EnvironmentFile=/etc/caselens/caselens.env
+Environment=HF_HOME=/var/cache/caselens/hf
+# refresh the cache from S3; a failure keeps the existing cache (leading "-")
+ExecStartPre=-/opt/caselens/.venv/bin/python -m caselens_storage.sync
+ExecStart=/opt/caselens/.venv/bin/python -m caselens_server
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/cache/caselens /var/lib/caselens
+
+[Install]
+WantedBy=multi-user.target

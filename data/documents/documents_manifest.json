@@ -1,0 +1,15 @@
+{
+  "_comment": "RAG document sources for CaseLens. policy: full_text | quote_only | exclude. To store a quote_only document in full later, change its policy to full_text (licence must permit it).",
+  "documents": [
+    {"id": "remind-2024", "level": 2, "title": "ReMIND: The Brain Resection Multimodal Imaging Database", "doi": "10.1038/s41597-024-03295-z", "pmcid": "PMC11093985", "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11093985/", "licence": "CC BY 4.0", "licence_verified": true, "policy": "full_text", "case_ids": ["all"], "quote_snippets": []},
+    {"id": "eano-2021", "level": 3, "title": "EANO guidelines on the diagnosis and treatment of diffuse gliomas of adulthood", "doi": "10.1038/s41571-020-00447-z", "pmcid": "PMC7904519", "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7904519/", "licence": "CC BY 4.0", "licence_verified": true, "policy": "full_text", "case_ids": ["all"], "quote_snippets": []},
+    {"id": "imaging-cns5-cimpact", "level": 3, "title": "Imaging diagnosis of adult-type diffuse gliomas in the era of WHO CNS5 and cIMPACT-NOW updates 8-11", "doi": "10.1007/s11604-026-02013-6", "pmcid": "PMC13526116", "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13526116/", "licence": "CC BY", "licence_verified": true, "policy": "full_text", "case_ids": ["all"], "quote_snippets": []},
+    {"id": "ng-grade2v3", "level": 3, "title": "The critical issue of grade 2 vs grade 3 in IDH-mutant gliomas", "doi": "10.1093/neuonc/noag143", "pmcid": "PMC13550663", "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13550663/", "licence": "CC BY", "licence_verified": true, "policy": "full_text", "case_ids": ["all"], "quote_snippets": []},
+    {"id": "who-cns5-summary", "level": 3, "title": "The 2021 WHO Classification of Tumors of the Central Nervous System: a summary", "doi": "10.1093/neuonc/noab106", "pmcid": "PMC8328013", "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8328013/", "licence": "unverified", "licence_verified": false, "policy": "quote_only", "case_ids": ["all"],
+     "quote_snippets": [],
+     "quote_snippet_schema": {"text": "short verbatim excerpt (a few sentences at most)", "locator": "section or page", "citation": "required, shown with every use"}},
+    {"id": "cimpact-update12", "level": 3, "title": "Validation of proposed cIMPACT-NOW update 12 molecular grading criteria for IDH-mutant astrocytoma", "doi": "10.1007/s00401-026-03058-7", "pmcid": "PMC13391642", "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13391642/", "licence": "CC BY-NC-ND", "licence_verified": true, "policy": "quote_only", "case_ids": ["all"],
+     "quote_snippets": [],
+     "quote_snippet_schema": {"text": "short verbatim excerpt (a few sentences at most)", "locator": "section or page", "citation": "required, shown with every use"}}
+  ]
+}

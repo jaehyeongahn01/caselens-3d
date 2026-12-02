@@ -1,0 +1,17 @@
+{
+  "doc_id": "L1-ReMIND-066",
+  "level": 1,
+  "doc_type": "case_fact_sheet",
+  "title": "ReMIND-066 사례 사실표 (구조화된 메타데이터 기반 사례 사실표 (임상 기록 아님))",
+  "source_url": "https://www.cancerimagingarchive.net/collection/remind/",
+  "doi": "10.7937/3RAG-D070",
+  "licence": "CC BY 4.0",
+  "licence_verified": true,
+  "quote_only": false,
+  "case_ids": [
+    "ReMIND-066"
+  ],
+  "language": "ko",
+  "retrieved_at": "2026-11-26",
+  "file": "ReMIND-066.md"
+}

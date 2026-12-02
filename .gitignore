@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.cache/
+
+# Secrets and keys
+.env
+.env.*
+!.env.example
+*.pem
+.aws/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Local data and outputs (not redistributed)
+/data/*
+!/data/documents/
+/data/documents/*
+!/data/documents/documents_manifest.json
+/outputs/
+*.npz
+*.nii
+*.nii.gz
+*.nrrd
+*.pth
+*.pt
+*.log
+
+# Viewer data generated from MRI (large; regenerate with neuropath3d.export_web)
+/neuropath_web/data/*.js
+!/neuropath_web/data/cases.js
+
+# Working records and backups
+.agents/
+.backups/
+*.bak

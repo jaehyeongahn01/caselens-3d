@@ -1,0 +1,13 @@
+# CaseLens 3D extra packages (pinned to the versions installed in .venv)
+playwright==1.65.2
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+pydantic==2.14.4
+httpx==0.28.1
+websockets==17.4
+pytest-asyncio==1.5.0
+faiss-cpu==1.16.0
+sentence-transformers==6.3.0
+openpyxl==3.1.5
+boto3==1.44.12
+botocore==1.44.12

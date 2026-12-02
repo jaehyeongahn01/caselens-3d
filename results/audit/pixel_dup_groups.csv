@@ -1,0 +1,301 @@
+﻿re_rgb_sha,n_files,n_file_hash,n_class,n_split,classes,splits,n_train,n_test,first_path,dup,중복 종류,위치,클래스
+016dcfa082b34fea7335ba42416b197f3feece21071817691aeaa19289ff0528,5,2,1,1,no_tumor,Training,5,0,Training/no_tumor/image (13).jpg,True,픽셀만 동일(파일 내용 다름),Training 안에서만,같은 클래스
+017c2bfcbd0f96a74d616625b19bd59e56a4867497e39e9bfa5a8edd54c871ff,2,1,1,1,glioma_tumor,Training,2,0,Training/glioma_tumor/gg (335).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+01a6908a4d7860d957f8005793b24de0c5755a76821e1dbad84057d7552cb33d,4,1,1,2,no_tumor,Testing|Training,2,2,Testing/no_tumor/image(32).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+01d0b59de8c0a274ef2e2a3c317c437303f59a5592d0befa3fcd0d4421558271,2,1,1,1,pituitary_tumor,Testing,0,2,Testing/pituitary_tumor/image(60).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+022254afd87eee323db747156306ba9bb438c59cd0a797f90236ce8698c32103,4,2,1,2,no_tumor,Testing|Training,2,2,Testing/no_tumor/image(11).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+0241a4c2a3b2ce5efa2afd34aa597952bf3ade14efaaf6f91c877b208e06b003,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(96).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+054caced050d580d2b2b31f55a9574d7b68c9aab7fc8115577314f6103959604,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(43).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+06c1042264d1a49465971aa14957ef6b8e2842f2ca388c24b7201f7f75274ef7,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(113).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+0731eec436d23b22fc628e970d5c0b1a849300708d370bdf2072f792c8c5eb68,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(43).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+07696ca8cc1003ef44ed366b89536d5faf4ec977442b1d8090fcf6620803de07,2,1,1,1,no_tumor,Training,2,0,Training/no_tumor/image(168).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+082c88ee4451669e923f238d787b2a2c1d55d0a540fc7849486be325daf4a179,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(30).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+088f8fcdaa5858b83c234ac57999d0a0e743ba53d6b82d6b22812e5d294514fc,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(66).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+0b2d08af125b5726fa686d3948d041392b7fcaaa91f83673cc07b6213a6d6af9,2,1,1,1,pituitary_tumor,Training,2,0,Training/pituitary_tumor/p (751).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+0b445f4670ee6529d601181f0dcf04f4051607a385dd041cfb80b9e85ef9e527,2,1,1,1,no_tumor,Training,2,0,Training/no_tumor/image(102).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+0b5de6b626ac5ecf8f0bdc89048c7347c5f1e794a57e62683cf9024fb8aeea0e,2,1,1,1,glioma_tumor,Testing,0,2,Testing/glioma_tumor/image(31).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+0ba577609dbbdce93c7ee3744ddf4a068c26a456309c660d28e09c9c71ebe9fd,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(36).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+0cd75bbed77e4fb75a6562aad6aaf2522574c9597ac51c128fa79f72b2ec3261,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(28).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+0f7087085d9fe6e21550be15b1d9663782ec3a76a649c11f2c1bfac45f99df28,2,2,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(23).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+0f80120751f8af300edda0cdd4ec2a83f9fedc1836bbf9774961c51d667aa68f,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(18).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+0fa2aee8e1416743034be357052184b3963f5aeb857ed84453604690db638b92,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(17).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+0fd5b36c80e1a8a8e9ecd34c9e7647bb177c075a4195284a45a89fe27ee35e48,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(76).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+107c5780b70e675c0ac40f95a2578ce28fb5dbb9d5385a223e480fced6e91de0,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(30).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+10ed353f35e7733c64bae8453383d7546fc124e9d3669462afd1d94538f668e8,2,1,1,1,glioma_tumor,Training,2,0,Training/glioma_tumor/gg (162).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+110939c6bb8e3012f413d50e064d96f27b6cd8858f106d7f7b3672872ce6d74e,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(94).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+137edf645922b07727251fbb08a4d629ebac86d1afa43abb9f83fc94e576e13b,2,2,1,2,glioma_tumor,Testing|Training,1,1,Testing/glioma_tumor/image(62).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+13928e6e0924537a7b219c72284ee14bef3fd9b84b3f97a499a3d2a40dfecbe8,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(104).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+14eb9efbd7bc7db9d8659054bc736cd5f9f0ddeb1c1e0289d00249d0285e34b0,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(59).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+170855894c71be834c7c6e4370aead307a14f4a1049c05c4997a69bf79d65c3d,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(77).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+1761a03fdd33175ca63c261565f4dacb00455026b2038e02dd0d47c95db5f586,3,2,1,2,glioma_tumor,Testing|Training,1,2,Testing/glioma_tumor/image(64).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+1808613c87be167b1962bda1efbb36e3bc6f91a15c26813304114eb002c58e62,2,2,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(4).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+18d093aca73b177483bdb1e36f10417661c926e248d6370539b7c3bae163a31b,2,2,1,2,pituitary_tumor,Testing|Training,1,1,Testing/pituitary_tumor/image(31).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+19043ae4f621e2df5521d7736cb657dbfbbe532114786bf8e34b9efe0fa86386,2,1,1,1,meningioma_tumor,Training,2,0,Training/meningioma_tumor/m1(15).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+195519073a850ad76e4ca96600708bcf2d9f78efb12ab1532054f3c7c70a9b46,2,1,1,1,pituitary_tumor,Testing,0,2,Testing/pituitary_tumor/image(7).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+199df238d4e287d04601254ce2a32e8d2007f2a54adeebe6bca5ada30f436528,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(109).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+19cea66c2f42d5bc508aaf40f34f6d88a24c939a9cc2b164eb4f10009641d6c3,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(53).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+1b339bc8e072f831d814558ea1c7f4862c113a63c49fa1fcd90bb40f97b92458,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image.jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+1bf68ebd2b94a07e35f3cafdad6530b7d4b61fb26d15d3c5f0fb552f2e46f097,2,2,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(5).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+1cb8ba6297d7765bc3ef47cc284c9d18cd4e8be06fdacf4fa9dc6504b304e57a,10,2,1,2,no_tumor,Testing|Training,5,5,Testing/no_tumor/image(15).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+1defe0596b1bae081b527700b41efece7c0ce74fc535155fb0430d6bf8f9d8ff,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(82).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+1e63c456fce555e43d771640e08a95c9faceaffece007b5b72c1c003daef7d78,2,1,1,1,pituitary_tumor,Testing,0,2,Testing/pituitary_tumor/image(63).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+1f4165196a29895318a1956095631c7d8115829a47dff94e9d0656061de4c1d6,3,1,1,1,pituitary_tumor,Testing,0,3,Testing/pituitary_tumor/image(41).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+1f8a4e2eda3f917d1a1cd1bbf501a047ed0c43664e557f49b6875945d1c2aa99,2,1,1,1,glioma_tumor,Testing,0,2,Testing/glioma_tumor/image(77).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+20ed4187a89f1f8c3acd7900ecabdf0f3804ab6fb8f094ec1333a6559f9d6d67,2,2,1,2,pituitary_tumor,Testing|Training,1,1,Testing/pituitary_tumor/image(15).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+215e194a17e52481c9ab92a2b0e91566d03332a0aa47fa4b1fd0132f8380c72d,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(77).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+21ae00495af6c31d487ca1489cccfdd56d9ca9386f82c462043a5e7e7ff315a5,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(47).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+2272f4c4e9c6e5036ef85e4cd9d9271e78b15007ca22afa4c5280a2982c8112c,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(29).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+2314bb199100ff44b969547b1c9eef91fee679a04a0aa613091f8ae22bed1952,2,2,1,2,glioma_tumor,Testing|Training,1,1,Testing/glioma_tumor/image(68).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+23ba0f822fa01af2201accd13dc5c10c806d05bfd40613948899233dcb6f4e98,2,1,1,1,no_tumor,Training,2,0,Training/no_tumor/image(153).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+2606d15d1f12f67778b1154320a3bf69fc25b03e2b554bd1fc8af06767672ad0,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(56).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+2695d20b7792de1e275ea82239b08dcb39f3a1a671c753d4b62b156c3604d9ca,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(44).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+26be41f88d246f14d432a33f13369220f7afc1dd356663b0f347aea614db7915,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(34).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+27442423b0c73b0a5c0fd760a7e2cfd0af8e642b1bf7937fed59b9203bd4501c,2,1,1,1,pituitary_tumor,Testing,0,2,Testing/pituitary_tumor/image(27).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+277e91c9dacebbdc3081356842219860c219502595991e7f75363b1ede3cfc4b,2,1,1,1,pituitary_tumor,Training,2,0,Training/pituitary_tumor/p (825).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+281d929e0a424a256a2c0298615a9a0110b05d7efe492569c351519e52c2b126,2,1,1,1,pituitary_tumor,Training,2,0,Training/pituitary_tumor/p (302).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+28537a38aeef0205a5b1247cbd4b62c885af64fbdf8aa10ed391efcaa79e83ab,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(10).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+28785bcbd663972c09964194ea6f6d5ea15945ac072361c7d0ee5c28390b3118,2,1,1,1,no_tumor,Training,2,0,Training/no_tumor/6.jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+289f229b3d3e48d44d942034be44ca27bb521c5079b54ba615761d1453572b93,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(34).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+29219df52d5d6b11c07bdcb65cfe0699516b10c9631fe0b37771da749fc4285b,2,1,1,1,glioma_tumor,Testing,0,2,Testing/glioma_tumor/image(50).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+2af2685978b4e53eccf5839e513711d80b3348b0931e212d7cc413cf910c0183,3,2,1,2,glioma_tumor,Testing|Training,1,2,Testing/glioma_tumor/image(70).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+2e8094d6072cf0effca3b7aa0f92ad2d12f7811cb261b476818e6a420007e6c9,4,2,1,2,pituitary_tumor,Testing|Training,1,3,Testing/pituitary_tumor/image(76).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+3001107fd6603619f0f86a727a013eabb2f5dcab54b75d9ee7b6ee2a8a7c5f1c,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(28).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+31962adb979b957fecfaba3ee78286429f762b033fb516cbc510c70317422d4d,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(51).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+31a9a72bc9a5e909403afffeab3496896713ad0e85e2f16dfb3f58f279a4be6a,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(25).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+326465ac532e4b5ac130af975d0948cfb91f21453361787e68e1beff7330412b,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(41).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+336db9961feb7869f3d5c196c132e15477a62c5dff7c2998dba1c552c9c2d681,2,1,1,1,pituitary_tumor,Training,2,0,Training/pituitary_tumor/p (242).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+351f97c9974186d111117fa00b6d7fb8f7b55a8b45bc6016126a68dd60aa6df3,2,1,1,1,glioma_tumor,Training,2,0,Training/glioma_tumor/gg (629).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+3580f5739fff5462e392df9ea8e95096b0ce7ed23f78e43ee07ff0f7e389dee7,3,1,1,1,pituitary_tumor,Testing,0,3,Testing/pituitary_tumor/image(47).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+35fe2cbe5963f285076185b48dd29e1be5c710c5a23ffc1dd590a56d6b8f6677,2,1,1,1,pituitary_tumor,Training,2,0,Training/pituitary_tumor/p (196).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+37a7c38a450a9bc8237328b772710e2a20ff4cd83437e0d0dcee9b1942cdff13,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(38).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+3965da66127d96d892920d0199c1fba4fe9eff1da1b13165b69704d6ae23cfef,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(120).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+39e1cb01f84fb2f46e10b7a4f8ebe04602307f2a89d4579b63ac65fac0c64819,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(91).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+3c984232d33e4a965dc6936fd824bc97f51d32741305f62bff224344bc6feea1,2,1,1,1,glioma_tumor,Testing,0,2,Testing/glioma_tumor/image(21).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+3cd30d3ac669d183edbeb5c73c01fc45f955b304d79d14dc71e9911b6a51d786,2,1,1,1,no_tumor,Training,2,0,Training/no_tumor/image(212).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+3d46d8219891d9947c8596d64f6bf8edf1bc57bdb9041fc520d3b1f4c7fbf11e,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(63).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+3e97b7df773e1be7506700a66667e2bad93e97fbdbcb8efeb0f6ea6e0f58808c,2,1,1,1,glioma_tumor,Testing,0,2,Testing/glioma_tumor/image(3).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+3f0388d1f6de6a0dc3683c491d4f6907a00596a6020b689c58cc687e500c5041,2,1,1,1,no_tumor,Training,2,0,Training/no_tumor/image(164).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+3f04113452e2e59e214ffc787cd997b943639fde74ee48caddf97c256637f2d7,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(12).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+40c4c195dc208db9f1e5821bf6d1bae1829d52d5d21f2099ca74587fe090b430,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(90).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+425ece7276d86e0212b70e8b067cae42c95f7595a00865de80eb8034590bdd7b,2,1,1,1,glioma_tumor,Testing,0,2,Testing/glioma_tumor/image(93).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+42f7a6c959b7d5ba7f4b0e6c483519c6d7679844912d851704b7efd189c98033,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(93).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+44171ad6aef9a129e9510a8b841aca89676a50e21f5c87ae73f9bdf57288bce6,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(9).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+441f9845bc638af60c4694da05b642c5c23d6f2d6fb92d06ef72155854030720,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(26).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+446687278888e35e82c08cb985ce87c8b2634b426d56c43deffbf4a809f181ff,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(20).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+45178a0f4be14039c5fdfbad8d4df6262da8855e87e6cf0253fcbdbd3bde7ff0,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(72).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+46b45a09eca0b9f96a63eb909ab38cb5b54a5813c623cebcb7ecc51fb29bf941,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(107).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+4762a3d2e5cb33207ea22d25c156fed03bb72b628ac3c3f92e77ff9e900a1d13,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(85).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+478f7f43fd5d34e9bb5e036b21ea310b08ae94d8fb5b595c202c8fcec1b4feba,2,2,1,2,glioma_tumor,Testing|Training,1,1,Testing/glioma_tumor/image(72).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+47a5c9013cd67133b1b5704b2d6f3eedb4fd39d7cb858af17c00c01195f5abbf,3,1,1,1,no_tumor,Training,3,0,Training/no_tumor/image(142).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+47e1eea079bae0a22ffed92945b5b37c63729b00afe88465dcf5a09a96dcd1da,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(71).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+49670f12f58a102b599d4f2ec0029c5afada015eb1f8572c2eb65555a43485ff,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(87).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+499e9e9ddf8f3e08e8bdb61608c935e4c6fa801214adda1faa3654b879308956,2,2,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(6).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+499fa8e15ba3c54d319dda59d3f7209a67ad6a7cb860ea1350c882ffb11abbd2,2,1,1,1,pituitary_tumor,Training,2,0,Training/pituitary_tumor/p (407).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+4a5d2a59ee52bc7cfa72b0244d4fc2c25231289c927c26deab4373d8788ac800,2,2,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(3).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+4c17e68323bb98f8e3dc314826f73749444e1210c50490e3904d3783b133e69d,2,2,1,2,glioma_tumor,Testing|Training,1,1,Testing/glioma_tumor/image(73).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+4cc3553303b7b7b4e0be640149c4bc81457321aa087b1ba26411c2a91a2054ba,2,1,1,1,meningioma_tumor,Training,2,0,Training/meningioma_tumor/m (182).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+4cec4568c6ae65d0df3089aea6833174b24baebc4fa5e89241e736d66f4bc3bf,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(124).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+4e2871fe739d24f48541eec5da26f64360e714a0fabcb273682419845de5ff35,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(69).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+504a9b1f6fe1ff4908fab688491b9995201eb3e53a8292df8a16f6a94a74cbbd,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(92).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+5147ee0727490cd1e25df98cff6a034cedb6037f90d864332f10150920c2a05f,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(59).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+52a340b9ac04f046031b814a7aa0eb2e93f4874dce64458979590d54737ba788,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(27).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+52e5d75880b7adc9db71a3008893cae5b1c2933410322e1a677fc320a41e2d5b,4,2,1,2,pituitary_tumor,Testing|Training,1,3,Testing/pituitary_tumor/image(85).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+531aa89c935d2f26a58e34bc9555d8930d3345b9bd33c0ce077c1e435ccc405a,3,1,1,1,no_tumor,Training,3,0,Training/no_tumor/image(173).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+53c0c4b07fbb50ad1873afbb75227d37a263a68a312813e4343f109f71162fd4,2,1,1,1,glioma_tumor,Testing,0,2,Testing/glioma_tumor/image(30).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+53fcc48e7e353dafa7347b2d8e0c051733ae862549fecdb46861d5f4c470b9cd,2,2,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(2).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+5516e93f82ad0a9069a85365ad330ebb324e79f5a8ea43ce9eae00cb77d1a897,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(33).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+554234b7fe1fa24d49092b0550d60b2887f9efabdd75b97cfa6d933c35dd8144,2,1,1,1,pituitary_tumor,Training,2,0,Training/pituitary_tumor/p (388).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+55e62cfbe09927b5732a14d39b3dbc66d8de2d74e9897386bbac8c9f74a79020,2,2,1,2,glioma_tumor,Testing|Training,1,1,Testing/glioma_tumor/image(76).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+57ae58bef105216eb5c8bc256765c0a9528c9c15cd823577351697ec6d7f85da,4,2,1,2,pituitary_tumor,Testing|Training,1,3,Testing/pituitary_tumor/image(35).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+588565301607c57cae754933e3f2e24aa81a5b106c24825501f58c1ca404f5b4,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(58).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+58a0132c74bcf9634b0a41abf9a394a4b7909c8e42a655a6abe1a5e13d13104e,3,2,1,2,meningioma_tumor,Testing|Training,2,1,Testing/meningioma_tumor/image(90).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+59ac21a9a6a8880b2c2d1208c35bc3da2689e82953cae4c8b9ec224dcac98381,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(75).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+59eca1d17e9984f3384e37e45e168853470f5ec4b6b8d0dbfbb5dfb3ba6e21ab,2,1,1,1,pituitary_tumor,Testing,0,2,Testing/pituitary_tumor/image(67).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+5b53890928f26118d7e44d0b326cab4c6feeff40c46b7fd6bd3085754ee8d5f7,2,1,1,1,pituitary_tumor,Testing,0,2,Testing/pituitary_tumor/image(69).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+5c0d3ad1007d8059b85083275f434aa4b76723f8a6391cae70056028d963fb9d,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(44).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+5c17da48b72199e1ce8cb5908e41e98ca84d1e8a4fa7d08e33d2d837a9d5cd1a,2,1,1,1,no_tumor,Training,2,0,Training/no_tumor/image(103).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+5ea324ab0bfa32c0b6e6d0f99cb0f2f07667fda673bbd667f2f092239f2ce311,2,2,1,2,glioma_tumor,Testing|Training,1,1,Testing/glioma_tumor/image(63).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+5efda4cbdae7da1d0070997867a6c39440d1d122253a8a2bc2030a76b8beca48,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(38).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+5f59eab04e6a33c0fd9f143a3f258df7bca5097a8479794c415c74e395609998,2,1,1,1,no_tumor,Training,2,0,Training/no_tumor/image(145).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+60a0c1929abeef25affbd380277f06f8b2fa1dc44b07393a544b2747252e35c1,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(16).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+61c5fd896dd1ce468ea2e3fb479ec7af66bf68c0e3edb88f18d35691620c3cbb,2,1,1,1,no_tumor,Training,2,0,Training/no_tumor/image (15).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+632bd141e37a6ea8b2704c89b42172434b66c2e5bf525de00a750ea12caf6074,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(8).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+633b6658e964f393823c7aed109d657532722ea5be3483a26e597f5e311bbac1,4,2,1,2,no_tumor,Testing|Training,2,2,Testing/no_tumor/image(80).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+64a9cf644808ee4e1848be968cfaa1700332a8979f7982dbe9432e5be5b5ac5b,2,2,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image.jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+65891cbba559ab78e568b2445965efaa4938fe6805121c2b8c72737873d4526f,2,1,1,1,meningioma_tumor,Training,2,0,Training/meningioma_tumor/m3 (164).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+665071a4631d79fa488c9e69738ed767ecd77cebb7acd2fbbf3f5aeeb819f6cf,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(23).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+67a8b3ee85e9bee199cfcfcf044a14b090ace672c887990e7e4c82b94bca7c42,4,1,1,1,pituitary_tumor,Testing,0,4,Testing/pituitary_tumor/image(92).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+67f349c9d5f2ef599ab0bbd92083c7c3d972d5906e65e8b5e41574a5d2593b50,3,1,1,2,no_tumor,Testing|Training,1,2,Testing/no_tumor/image(31).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+6851ca2118819e43ee7c55cebcb31ed2f8c7f451d68ee41a66cd596a144e2938,3,1,1,1,no_tumor,Training,3,0,Training/no_tumor/image(166).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+6888d4058876b1f09051de629a2bfe902325ce8477290c34d5dee0d412faf479,8,2,1,2,no_tumor,Testing|Training,4,4,Testing/no_tumor/image(10).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+68d01d281eaf4f083b27093138374c26911ecaf247499d1870f771cce5eb07ec,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(83).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+68ff23efe675e3a0bba89a156ec5fbda46d0f180b3465759d284ff07cdc36590,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(39).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+69458283e4b0b40c810f46d2dbbd3ccff82bfc508044b58262f3c7dcaaf7e033,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(86).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+6a927406df1396999880890aad01b9b8473a11f289defc55733d2d4c3f33fa9b,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(65).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+6b14153d10b45266a38f48ff02fe83a0f15a4784d6dc2cdf03e67eccee5287df,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(76).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+6ca49087c681098405f19fd501a3d3b227f4465fb0a0bd6a398a43b7359d0494,2,1,1,1,no_tumor,Training,2,0,Training/no_tumor/image(101).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+6d2ce26bd0dd26ec868326c0ba4537d4e484075c038f169be908067da5f000b2,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(56).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+6d7ae6ed2ac98f87521be0a7be24277cdeefb9a7ff33e8069f647cb239910a62,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(96).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+6e2bd7f28abfad33b6114c6169fca0c83254251b02232c246c1c04aba3ab5c36,3,1,1,1,glioma_tumor,Testing,0,3,Testing/glioma_tumor/image(11).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+6e60525d8cf5b6b09e2951463e66699597f34c957e77c69ae9992cbf6e7a2616,2,1,1,1,glioma_tumor,Training,2,0,Training/glioma_tumor/gg (126).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+71039ba5d0f6759a5787d609032687fe40ffd720e4da6c03055d4773754cf22e,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(65).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+71662eb3b1b91bd8a7254a1d5aefeff275737b18bc6b703b7825a858889d9f19,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(98).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+731083b737f4d336667ca61116618f379928ffcb0fb8495266d25d5d3a2d0299,4,2,1,2,pituitary_tumor,Testing|Training,1,3,Testing/pituitary_tumor/image(19).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+7324f0931349eab46a1116da3a175e4d97e74ea6471baad3370f84b8c36c4c83,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(125).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+734387d3fdd1f48562dd94ea9ddbd9d18b4bf910b46120a54d4f30f2bfdff155,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(83).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+75d7a7d13fb9b0fd39846e0b17b646402a339a9960890dd256e03e80b9998b6e,3,1,1,1,pituitary_tumor,Testing,0,3,Testing/pituitary_tumor/image(44).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+75f82575f4b2748cb62bf2a1e3df7ad814d91c58be69a37dd3e61b64052d4b47,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(27).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+75fdccf52ad46c5f66f84ec8035a26e31237b9660af5a40fa1edebbb9fc878bb,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(80).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+781ebd69fb2ad336262013ce025af651be119a91600b16bff2c8cc3309c22ae8,2,1,1,1,no_tumor,Training,2,0,Training/no_tumor/image(204).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+7870d4ef4851f7d77ffbc37fb46f1dfe849e9d5422e33ba0c3d7a6e7ae8b41c9,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(99).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+78eb183d6c477d0749157b57d65b6a61c1bde54676697d51f61dc095b50cc556,2,1,1,1,pituitary_tumor,Testing,0,2,Testing/pituitary_tumor/image(65).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+7caf5a6e2821a1575f96000aa4d7cf416e8958092b89f411253b6c7ce6a06ab1,2,2,1,2,glioma_tumor,Testing|Training,1,1,Testing/glioma_tumor/image(59).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+7d49caf69c92d598b81a16790c654f7560b899e7c8b00fc6741d00f1ec01850a,2,1,1,1,pituitary_tumor,Testing,0,2,Testing/pituitary_tumor/image(56).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+7df3dd6b58397888e74e19fb6d07a08580ebf38f6e2460e3010b9f5898fd4fa1,2,1,1,1,glioma_tumor,Training,2,0,Training/glioma_tumor/gg (271).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+7e0ed7c7427a3c5739dd62be203a5f397448fc9b3302ec76b0fd513603ab8005,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(88).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+7e690ed63f7ae9b546125c2bcc7057793dad8ce9287a6f692defab5f07411b2b,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(97).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+7eaa002a0f3e3218544c9380f26b51ac56250061b82317c54caeaea60d57ce14,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(99).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+7eefa339aaf3bd27901ed1bea319cf0e5c8be8214205e8cd33bfcc13220b1984,2,1,1,1,pituitary_tumor,Training,2,0,Training/pituitary_tumor/p (251).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+7f4ffeb5abe0fd73e2d2a731a96c35572dee621614fa0166e059393f8451d645,2,1,1,1,no_tumor,Training,2,0,Training/no_tumor/image(138).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+813f00b2109d12998f6ef18107078623ce54858d29394f6e9d3819837bbc3c2a,2,2,1,2,pituitary_tumor,Testing|Training,1,1,Testing/pituitary_tumor/image(13).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+83bc64dae3ec27d7876716be69e8c7814f06fc246ad316926b74ffe9866a1ff9,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(42).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+8577f362d42e2a3b0004f1f9ba1c166397773392f75156256c3d2b60cd91339c,3,2,1,2,meningioma_tumor,Testing|Training,2,1,Testing/meningioma_tumor/image(92).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+86004ff7b5b9af3a4703e1debe2ec6f7642071043c93944d96a39d252a7cc1ab,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(81).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+87f57378111a86e554ee3957352e040bb146dacdb62b4078b1ecaddf89ad7444,2,2,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(7).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+88860eb96e29ff9b2da365b111aa366a6b28f4131a2d7370897c907aa1367307,2,1,1,1,pituitary_tumor,Training,2,0,Training/pituitary_tumor/p (780).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+88985660b93ee49486294a5f7dca3e5ebee80923325c3607287632926b235610,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(49).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+8b13a28a377a1a9298c972278f89f734e9ecbacc8fb97883835f27e2c8e8417d,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(7).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+8fe068eddb9b99be137b179ffb3097e7adab79fdde065f961b78e946595adfb1,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(121).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+9138680b551d4495a27d6f3abe74d43bf9fad714a195e35cc4a18d51ae24f4b2,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(94).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+92427837587cb1db1deb5c16de3523efc9e65342053e7470b1a4d740a2ec6a18,2,1,1,1,pituitary_tumor,Training,2,0,Training/pituitary_tumor/p (741).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+9256540dbee10ada1abf65e3f8605747b1403631eeeb961624313c1f63258317,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(58).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+928d0e3e00b14c27e24d4dfca8cce42fab89a3a7bcc8e714db1d2d1f629e1296,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(55).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+92e7cad20faeab4958d20e2459d7d63b3c35cbe60a16ca62a32a007b5173cf84,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(74).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+93a99905a5940226f125617f497d3c74ff57d4abbf691b78d6dc1ef5accaeb13,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(11).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+9449f17f259fae31cb13c5075e289f526c052c8a428f09e05a0225dc97669372,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(3).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+95e5a64a421e087614fff4fad10c1b21c69f34393dcc9877ed1da2f17919976f,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(39).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+9714328e70b5d01249d7b6f7f9a302cab18aebc08dc2161be80daf43a3836350,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(57).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+97796b2a849bfd693f2d68411d3ebbbcc409b7c1176d705a5e530ec1744477a0,3,1,1,1,pituitary_tumor,Testing,0,3,Testing/pituitary_tumor/image(89).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+97952d84e8c817ad385c69ba685b3534fb8857456153f56444effa020f1fce31,2,1,1,1,pituitary_tumor,Training,2,0,Training/pituitary_tumor/p (737).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+97c55e30b9dded62a4722efba550ba6b2fd2b4026adc508d06c17ce273405147,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(102).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+9a798799674ab87777c2e9998217ff26f3cbcea6cc39242cc159dc866dc32462,2,1,1,1,glioma_tumor,Training,2,0,Training/glioma_tumor/gg (762).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+9eb3b566bcf27ca7a770114e30e7a2fcdb18198f0f75c6def298eac4098f4e0d,3,1,1,1,pituitary_tumor,Testing,0,3,Testing/pituitary_tumor/image(53).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+9ed58d7cd5e65ef6c6959729fa73856b0632afe39c325693e28cabe72d09438c,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(95).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+9f878dadc0d85923313a7a81832cba5dadc3a37e1aa840e8b411e27e81222697,4,1,1,1,no_tumor,Training,4,0,Training/no_tumor/image(143).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+a0bb7df76c34608c2fc23e41d23388872f534b5f213dfb0aeab2a11d41c91917,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(100).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+a12929a1a354590a29263a8c1dfa5442b0334b5697a99c52a63dded988dca7b1,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(22).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+a1ebfc36be0a08a0c7cf225d9efa3e6e01fdffb3f66ee068a3e83d4a4fa37118,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(32).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+a2ca9864d1975ff9e37e2e986d1f04f04f0c628ec2b8ff6990588ac365cc7569,2,2,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(19).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+a3084d1e3a8b2d6a83027d00af27bce75e4ac62e48cf9a496c0a57051e3b94d6,2,2,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(12).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+a507fb03ffe97459b7783ff47cb9c3da657275767ed45e6f9b2a790c2f856c0c,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(15).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+a5272b5493f9f7e33ff3eb7a33d04e4eb0dd185cda3c89a5a5dabcf0da36d2a9,2,1,1,1,no_tumor,Training,2,0,Training/no_tumor/image(169).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+a56dfac80d6f1724997f2c33b3b51ac1e4bc332dbebd6fbc90fd02b23d8e7175,2,2,1,2,glioma_tumor,Testing|Training,1,1,Testing/glioma_tumor/image(60).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+a630009f0e8381ea546f8c0934217a6891e0d6260f5a02a2f3f5dcaed023110a,2,1,1,1,glioma_tumor,Training,2,0,Training/glioma_tumor/gg (104).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+a74cbca554aeedc02d6151ee09e96ceb8dd017e5b29a58af3019c69943a9a63d,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(6).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+a7a2bec4676184959bbcfd8e0ad1261371c9ee9c404540d6634380e8385de452,4,1,1,2,no_tumor,Testing|Training,2,2,Testing/no_tumor/image(25).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+a7ae7ded29c8dc554439ee5ffc1c678f8b1512e7d1aafb9fdbbb93859e387bae,4,2,1,2,meningioma_tumor,Testing|Training,2,2,Testing/meningioma_tumor/image(60).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+a861440d600199a5a44300a5650f904105c0506ee8d2b5595b7bfd3120a56245,2,1,1,1,no_tumor,Training,2,0,Training/no_tumor/image(158).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+a88e25fe4cb1f40263a1f3c2b64338b3fac28a2cd28335b40865780bc992670c,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(103).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+a8f6a153fdedd8acdc40d03d999ef6b4140ce19db5a97f7c794c3e94e4a09aa9,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(98).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+a9f2546ed6e241f759d1f76291e38982c87dc6f5ec221ff488694a86ae80a8a2,2,1,1,1,no_tumor,Training,2,0,Training/no_tumor/image(252).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+a9f3ff926cf7cfbd9891889b34f3d64ea46f57676507cc64281e1b447292d5fb,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(112).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+aa616a3d8e4051b3ad74f08e54061b60cc63497b2f70aa7456b08a10e66ad330,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(87).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+ab2656773346cdc1e69c0745c28e5260dc7a5828a2f80c2bbc3acc198abcfdea,2,2,1,2,pituitary_tumor,Testing|Training,1,1,Testing/pituitary_tumor/image(73).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+ab6a0e8a2752f9b561be40352d11a5e3ea2613eb9bf687da31228e0cbcc8db38,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(13).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+af3acb8bb94115159ab23187be536beb39c1d23798c995360c0e598e620b28f2,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(29).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+b080a353e790430c104e10d9a0b9e8d4881b4b5da9d45e5f6e340d184d7b0868,2,2,1,2,glioma_tumor,Testing|Training,1,1,Testing/glioma_tumor/image(75).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+b0b2ec64362c12d276960179716816dae72c98c7c4deeb99d2fd8c2e2fb82275,4,1,1,2,no_tumor,Testing|Training,2,2,Testing/no_tumor/image(41).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+b3ef0b2b435691c79679cba23f1548c32ccf9e1f0b99def4ac9ca2ce4ec163d5,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(2).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+b4515fa275b42d4acc7e73c5ceaae5d85c9a72d768badb836b48704765b85696,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(14).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+b4770428f6eb25d2bae1c68136da1a088c1efede7a9c42c925d505e9cbf9e990,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(91).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+b58984586057e6ce3c9fddbe63fb2c1ba7b416d1ce501d503ad84fd65d65f25a,2,2,1,2,glioma_tumor,Testing|Training,1,1,Testing/glioma_tumor/image(61).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+b6695397d2035688b69a0a8d70e5cd211da13626963bf3a8be3afea1780c6b0b,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(72).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+b685c9a93786df849b2df0184743cca94d98176b05e3bbbdfd25feac92b2de6e,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(45).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+b6a3d8bc8574a6b5c29d31d175334acc946be065b97562d61f430f50a9927c2a,2,2,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(1).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+b6d62b8f07a3b9bb0c4d06a04af01fd1088efdfdd330dab32fdda4fdedcbf8d3,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(93).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+b8642742a895d6c122003a345e27bc62fae94625099fcd4a16154176e1eee6a2,2,2,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(20).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+b967f713f3a93a5fa17480b71d3b55819b4cbd9f3d1edfd3b815e9cc29d8d6b4,2,2,1,2,glioma_tumor,Testing|Training,1,1,Testing/glioma_tumor/image(67).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+ba30a7a5274550732693eb1c029050fe19db39b774af5072cd126a4abcec1f3c,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(102).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+bb2fb0461438c218399d425e3f0f7b3a805525dac8e48292548b5c04fff0d414,2,1,1,1,glioma_tumor,Testing,0,2,Testing/glioma_tumor/image(98).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+bba8800f4851bc26e45d08df003e7c6766769854c0ee6f61dc86a9379f23f4f0,2,2,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(18).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+bbcf960eb2a9b995bd4df3c29a1af527290f61a42b615d05a5a42a0b54db8a34,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(57).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+bc3c4ce3b784db6b998c53fc94203790f2d64dc983860649932a2f1ea503bc32,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(35).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+bdf7db311934b1321dce0ee2dfe3db1bb6a3b250383a8d3af0257fd0a7e6cc7a,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(19).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+c0eaedf121c2172182a88dfe211ecc5a8a7d9bc7779e0a5281c491a664903c7f,6,2,1,2,no_tumor,Testing|Training,3,3,Testing/no_tumor/image(22).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+c3056fc15b978984c0f1d211793d34a68583eddf1959ec85d8858610ba76555a,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(89).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+c3199e6b65fa35ed142c0c08397544d5bf6d599166444d518b7ad12ada75b07f,4,1,1,2,no_tumor,Testing|Training,2,2,Testing/no_tumor/image(48).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+c3f7463b9ed3f965b2b619c567e6f72048ad1595004124da5dd376faa322e02c,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(62).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+c520923134837bc2a45567c47b00ad130b2105c3fd4ddfbbdcaf43ae1aba1a76,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(74).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+c56a3491336d7127b6b3bb9b34bf3ef938b1cd92095d7fcfa80922dbf226ed8f,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(84).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+c6c8496652c8dc9ffa7138b9ee5d2a31b1ba3abff10b84ab96576b51c61a9b46,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(64).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+ca266fa946bd7918da9b9cd0c4b4079a41cafafe86f816a8095e7074a92db075,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(95).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+ca320c87bd08d8c1274781aad0fad33344b6cd7516450d3064b4817dbf9789e2,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(73).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+cb1b9f8d2cfb729e107a92d02f61eab37919387f7e33502eb09f4540b9a1143d,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(68).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+cc403038c6a5a83486d7e94f539511cb58e0a9c3231bf5974e93afff2cea0962,3,2,1,2,pituitary_tumor,Testing|Training,1,2,Testing/pituitary_tumor/image(22).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+cca9bf3ba5576bd6e8eff77c27a9204e28827f325ed58b4226a484ec28bd0a5d,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(35).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+cd02ef300d1decd39b225dccaab8cf10271670ecd862dd541a62b67eec67d718,2,1,1,1,no_tumor,Training,2,0,Training/no_tumor/image(177).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+ce0e33de67f4f9eb72d40580253f48fbdd35c127e78a90bddb105fb8ce6bfa7e,2,1,1,1,pituitary_tumor,Testing,0,2,Testing/pituitary_tumor/image(81).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+ceca6f68d41ad286aa7f85f3c805c0017e3c582c9dc29703f3e35ac85085680e,2,1,1,1,glioma_tumor,Training,2,0,Training/glioma_tumor/gg (289).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+cf48ad9b66b38ecec0937c8d5ec62b8f3b7d3ca72abdc4f4f0748ffddd686f56,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(88).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+d0e070b64aef9feda1f6dc3f258938582e0144e59dd170e5c7bcdc34c300ab1f,4,1,1,2,no_tumor,Testing|Training,2,2,Testing/no_tumor/image(24).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+d1a2e46af251531a83d74108ee40b463bd91757d672cef3821bda5bb5915db80,4,2,1,2,no_tumor,Testing|Training,2,2,Testing/no_tumor/image(21).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+d1f6fdbc277d471259f0367c03c5c139e031c0b9a0678c86e27fdb8f15097188,2,1,1,1,no_tumor,Training,2,0,Training/no_tumor/image(249).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+d2bfad9275784d98af166749832e8799b6f04bd494f5931fcbe1a8d389b057e0,2,1,1,1,no_tumor,Training,2,0,Training/no_tumor/image(213).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+d4031a8123b620444ca5050e46f07485b0c58059ef83e1ff59855439b2b4ad09,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(40).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+d428a7fb03d958e6a82be7ff325f6121e5ee85614b279e003aa88d6012455c04,6,1,1,2,no_tumor,Testing|Training,3,3,Testing/no_tumor/image(46).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+d468a09e3cdd549adafc38afe79f02315720bf0c21584a9ccd0ff82fbb3cf32a,4,1,1,1,no_tumor,Training,4,0,Training/no_tumor/image(146).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+d4a97314fa8c88a32a4780a4e7b0417e05cc408a4385e979aee5e598e7de3e22,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(50).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+d588a1204a4d5ca8db4dfb14d50ba8cfda2f4ea62527ea470d9bd3510f8f20c6,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(40).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+d5b7e814acda37826e493195aed2e6f248316bf39bfbd32efe336c419c88b170,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(89).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+d60dae6da83e121fe151e2841e6121ff9a89430b14bea0642d67e632cb81d333,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(4).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+d67187349e77a7567bf147d0bdc5f0002f648e83a4bd9dcb5eb363fbea1b45ca,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(106).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+d6aa75aa13661c40bd81ea106e151c8220b9c7865a45f927f15cdffced84cff4,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(79).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+d8c84ed894edb04b8ac0da8cbd32acad4f16f5eab5599fd90f11cfa2b1e73fdf,2,1,1,1,glioma_tumor,Testing,0,2,Testing/glioma_tumor/image(1).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+da0e43b4fb607d8ff20a1ebddf03af060c5a519292a4131f247c0b76b6de81d1,2,2,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(13).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+da4a2c2656588b6b10d5bcad697995cf5ed633c2b8f98aef9d43b6a69344de80,2,2,1,2,glioma_tumor,Testing|Training,1,1,Testing/glioma_tumor/image(74).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+dc3194267626055263b24104ba463b68902205a2fa8be1e86c46ea206818f72e,2,1,1,1,no_tumor,Training,2,0,Training/no_tumor/image(276).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+dcf03e47117a42ec1746c485fe5b0a8cbc1e2f4a00923d87a56818d409047ed7,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(70).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+dec15790f11c94a6a667563462162343b61dc03d1ce1a271694ae0f73619ea4d,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(100).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+e2a75877d2d5dc1bf791e3c849fe1b2e90c25b3d01de1a104c0c49bdd4bd978d,2,1,1,1,no_tumor,Training,2,0,Training/no_tumor/image(215).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+e2e31f8f6e0583e97c0776f356f68bb80b16b2ceb25aee7efcb7a42b8ddc7cf4,2,2,1,2,pituitary_tumor,Testing|Training,1,1,Testing/pituitary_tumor/image(11).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+e41e47b005aca4465304108e76252460cecdc5921bcbeccec03628fde5799505,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(86).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+e45526f8aa850a5f69360c6b23fbcd606eaec18f828826b4475a90e2e0c3b691,3,1,1,1,pituitary_tumor,Training,3,0,Training/pituitary_tumor/p (578).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+e59d8c247df0dcddafa97493589e15aeefd1a513150278a15165e0e12089853a,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(67).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+e63c3d727b7b10eeb61f54f983f660b3b38031e79033f09348993244ac7fd719,2,1,1,1,pituitary_tumor,Training,2,0,Training/pituitary_tumor/p (140).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+e6b6de63ffdc8fe897edf562570918aeb34e7a009b006a5a1cfa0256869e9717,4,1,1,2,no_tumor,Testing|Training,2,2,Testing/no_tumor/image(37).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+e6c736923b7e90a0e430594f0eaedd6f797e0aa0e81c3a2061440520c434c45f,2,1,1,1,glioma_tumor,Testing,0,2,Testing/glioma_tumor/image(26).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+e788e96fb110d48bb94544b339bf75c423ab0badea69ce5bb9f500c4755f6e6b,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(52).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+e892d5439f8a770ede8e3dc41ed061bdd21b0d315d53d43e25513e7049360562,3,1,1,1,pituitary_tumor,Testing,0,3,Testing/pituitary_tumor/image(38).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+e990ee3ba366aeb475550e0abf54ef1469c6cf89577df8148b3c9f30ff679960,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(37).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+ea51b0348239340b9bd205d53966c3d6aa4a2ef8c348c2ae057cc9b843ceca90,5,1,1,2,no_tumor,Testing|Training,4,1,Testing/no_tumor/image(78).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+ea7f305e4c5ff62a1bfeb74848b11e76ada270d9e6efa9356ecaf63830cc9b54,2,2,1,2,pituitary_tumor,Testing|Training,1,1,Testing/pituitary_tumor/image(30).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+ebff4bcfac78394558423b93a0a8ac360ed0b5be23420537a1467f8e950199b9,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(47).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+ec5f9c331517a1e1958d68d76c9cde210cdaa45a676af0fa75947e55a042bfd5,5,2,1,2,meningioma_tumor,Testing|Training,3,2,Testing/meningioma_tumor/image(118).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+ed1f593d8bf46015862bfef8323f88db930e1d1bc8ef45f23266032dba2a4ffa,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(21).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+ed45e3b02da5940f195284af654bad3374e5ae5c1738855a78e15a4abdf79382,2,2,1,2,glioma_tumor,Testing|Training,1,1,Testing/glioma_tumor/image(69).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+ed470534a4f58049efc962c6b39d46bb4fdeba51cf2905747840da6513c6250d,2,1,1,1,no_tumor,Training,2,0,Training/no_tumor/image(211).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+eed5863800b873f0e8469513565a398a2a69c537ded81e8c5e036a1d919100e6,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(42).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+ef0330f282ae20607f6743f9a280f9273c6497b59f5e5d41ca102600c8c4b0e3,2,2,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(14).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+f046e3eb62ac961d88b676c3307ba5336cb6fdaea6e50f05a0f92aa72fedcfa4,3,1,1,1,pituitary_tumor,Testing,0,3,Testing/pituitary_tumor/image(1).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+f09e0dad64bd67f0d1e9b3dbf8487a7b340e4ede14da999c1f2194cc6132d037,3,1,1,1,no_tumor,Training,3,0,Training/no_tumor/image(144).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+f1f82049140ff8ec8b2c55a03513b594398c5594eba136d983162cf63a1a62c2,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(97).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+f327b313e0f213f72e0ce147792930cc79f31d9a82a920e16fbf417fdfc7d999,2,1,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(101).jpg,True,바이트까지 동일,Training+Testing 양쪽,같은 클래스
+f3460db28c01f246874b3a961fe63ab79809faa5850fc62acbb6a72276335295,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(82).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+f34cfbb44fb0db53f8acb87a2cbd0bac1fba349077c08db153281f8bb97801d0,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(61).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+f5300d6da9c40bd5c5d6cbfdaaec08afd134fc42cdcfef5b443129aa8d8df8c8,3,1,1,1,glioma_tumor,Testing,0,3,Testing/glioma_tumor/image(28).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+f5c147933f85a87c0117d15e39e7b2421c620ad5de62664717ba707e656bffc5,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(36).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+f631bc55755747637a3df7a1ed27a5f7afa25a67a407cf34bd31b853cc1ad099,2,2,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(17).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+f67d7198f11646a4bacd1ea9fb3c59d50f0a174f9b30e1f8ca25333664afb698,3,2,1,2,pituitary_tumor,Testing|Training,1,2,Testing/pituitary_tumor/image(5).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+f7d2308729770274fcfb77fb0fd22b7827e4490a91ce8e53d79b7a7e2d1b3c83,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(63).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+f7d54473a7a7bae4fc7eea6ddb88046f95bdd3f3e9805dd5394d2247c49a1a35,2,1,1,1,pituitary_tumor,Testing,0,2,Testing/pituitary_tumor/image(94).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+f7f79cb348cd48b1671a16dd7693a90b6e1bb0f99b3487786320710f694e0924,2,1,1,1,no_tumor,Training,2,0,Training/no_tumor/image(195).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+f97332330b66c16c6ff09301cce61014f826be80f5f450a0bdf269e84b4d1f24,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(48).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+f982ee7e65e884ec8eb6352c0d5493ccf325ec9d2bcc0b87b242d01406ba2926,2,1,1,1,no_tumor,Training,2,0,Training/no_tumor/image(127).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+fa979ae1690dc754316621a41efc3c0fd71ebbe60f12f73abde8e581564fde0b,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(31).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+fac7bb49e5e02e721734007cae7dbe47de0ac976607d3d879caa8928b9ba13d2,4,1,1,1,pituitary_tumor,Training,4,0,Training/pituitary_tumor/p (565).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+fb481c63b4838fab7a67ed3463ef8b050e039e5cac3574a805c4dadbdbc49002,2,1,1,1,no_tumor,Training,2,0,Training/no_tumor/image(105).jpg,True,바이트까지 동일,Training 안에서만,같은 클래스
+fbb5f51d464c2445ad485bad5dcc8fd77c8e3ea0d73710e8a481d84de1ae9def,2,2,1,2,no_tumor,Testing|Training,1,1,Testing/no_tumor/image(8).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+fc4647597b2e9849c104cddbddba722b6ee16ec8210219a6dc4669e61a83bc5f,2,2,1,2,glioma_tumor,Testing|Training,1,1,Testing/glioma_tumor/image(66).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+fcee35e8b4f17dd1df71b52983794559c0fd15fb6fc23fc64ab9b60e103c7e66,2,2,1,2,meningioma_tumor,Testing|Training,1,1,Testing/meningioma_tumor/image(46).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
+fdb32f43de59ce77b2884b45640d89ef20b9fc4906b31a18e0c91557eeaec7b4,2,1,1,1,pituitary_tumor,Testing,0,2,Testing/pituitary_tumor/image(87).jpg,True,바이트까지 동일,Testing 안에서만,같은 클래스
+fdb42ccca50ac4d32665df28f82ee3a5367798ca13f8dcd9578039a87da70a4b,8,2,1,2,no_tumor,Testing|Training,4,4,Testing/no_tumor/image(16).jpg,True,픽셀만 동일(파일 내용 다름),Training+Testing 양쪽,같은 클래스
